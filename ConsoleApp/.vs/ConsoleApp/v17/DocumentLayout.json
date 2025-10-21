@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\consoleapp\\consoleapp\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\consoleapp\\consoleapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\consoleapp\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9656D6A2-AEFC-44CF-AD65-392BF2A1911D}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\Dockerfile",
+              "RelativeDocumentMoniker": "ConsoleApp\\Dockerfile",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\Dockerfile",
+              "RelativeToolTip": "ConsoleApp\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-21T12:02:57.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\App.config",
+              "RelativeDocumentMoniker": "ConsoleApp\\App.config",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\App.config",
+              "RelativeToolTip": "ConsoleApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T12:02:01.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:24:23.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
