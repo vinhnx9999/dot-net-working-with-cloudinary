@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|solutionrelative:vinhmanagefiles.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EAB9127-ACE7-4964-AF9A-46F0B719C08C}|VinhManageFiles.Infrastructure\\VinhManageFiles.Infrastructure.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EAB9127-ACE7-4964-AF9A-46F0B719C08C}|VinhManageFiles.Infrastructure\\VinhManageFiles.Infrastructure.csproj|solutionrelative:vinhmanagefiles.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\services\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EAB9127-ACE7-4964-AF9A-46F0B719C08C}|VinhManageFiles.Infrastructure\\VinhManageFiles.Infrastructure.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EAB9127-ACE7-4964-AF9A-46F0B719C08C}|VinhManageFiles.Infrastructure\\VinhManageFiles.Infrastructure.csproj|solutionrelative:vinhmanagefiles.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\chats\\commands\\deletechat\\deletechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\chats\\commands\\deletechat\\deletechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.apis\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|solutionrelative:vinhmanagefiles.apis\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\chats\\commands\\updatechat\\updatechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\chats\\commands\\updatechat\\updatechatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\common\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\common\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\chats\\queries\\getchatbyid\\getchatbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\chats\\queries\\getchatbyid\\getchatbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\chats\\queries\\getchats\\getchatsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\chats\\queries\\getchats\\getchatsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\users\\commands\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\users\\commands\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.apis\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93162FAE-07E2-AC79-14C4-13FF834DE584}|VinhManageFiles.APIs\\VinhManageFiles.APIs.csproj|solutionrelative:vinhmanagefiles.apis\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\users\\commands\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\users\\commands\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\users\\commands\\signin\\signincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\users\\commands\\signin\\signincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\users\\commands\\adduser\\addusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\users\\commands\\adduser\\addusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|d:\\containerization\\vinh-github\\vinhuploadimages2cloudinary\\vinhmanagefiles\\vinhmanagefiles.application\\cqrs\\users\\queries\\getuserbyusername\\getuserbyusernamequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F15CB70-3CC5-4893-96E9-69F3B98AC6A8}|VinhManageFiles.Application\\VinhManageFiles.Application.csproj|solutionrelative:vinhmanagefiles.application\\cqrs\\users\\queries\\getuserbyusername\\getuserbyusernamequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Program.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.APIs\\Program.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Program.cs*",
+              "RelativeToolTip": "VinhManageFiles.APIs\\Program.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAIA3wBIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:37:52.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\Services\\ChatService.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\ChatService.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\Services\\ChatService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAtwFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:35:20.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "VinhManageFiles.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAtwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:31:57.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\AccountService.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\Services\\AccountService.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\AccountService.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\Services\\AccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:26:41.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\Services\\PasswordHasher.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:25:46.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "VinhManageFiles.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:25:33.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\DependencyInjection.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:25:10.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteChatCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Commands\\DeleteChat\\DeleteChatCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Chats\\Commands\\DeleteChat\\DeleteChatCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Commands\\DeleteChat\\DeleteChatCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Chats\\Commands\\DeleteChat\\DeleteChatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:22:49.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateChatCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Commands\\UpdateChat\\UpdateChatCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Chats\\Commands\\UpdateChat\\UpdateChatCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Commands\\UpdateChat\\UpdateChatCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Chats\\Commands\\UpdateChat\\UpdateChatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:17:55.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Common\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\Common\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\Common\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\Common\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:15:56.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetChatByIdQuery.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChatById\\GetChatByIdQuery.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChatById\\GetChatByIdQuery.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChatById\\GetChatByIdQuery.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChatById\\GetChatByIdQuery.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:12:15.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetChatsQuery.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChats\\GetChatsQuery.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChats\\GetChatsQuery.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChats\\GetChatsQuery.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Chats\\Queries\\GetChats\\GetChatsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:04:27.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.APIs\\Controllers\\ChatController.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "VinhManageFiles.APIs\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAlwEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:01:52.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:56:38.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:54:56.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SignInCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\SignIn\\SignInCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\SignIn\\SignInCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\SignIn\\SignInCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\SignIn\\SignInCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:53:38.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddUserCommand.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\AddUser\\AddUserCommand.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\AddUser\\AddUserCommand.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Commands\\AddUser\\AddUserCommand.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Users\\Commands\\AddUser\\AddUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:52:16.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetUserByUserNameQuery.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Queries\\GetUserByUserName\\GetUserByUserNameQuery.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.Application\\CQRS\\Users\\Queries\\GetUserByUserName\\GetUserByUserNameQuery.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.Application\\CQRS\\Users\\Queries\\GetUserByUserName\\GetUserByUserNameQuery.cs",
+              "RelativeToolTip": "VinhManageFiles.Application\\CQRS\\Users\\Queries\\GetUserByUserName\\GetUserByUserNameQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:49:17.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "VinhManageFiles.APIs\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Containerization\\Vinh-Github\\VinhUploadImages2Cloudinary\\VinhManageFiles\\VinhManageFiles.APIs\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "VinhManageFiles.APIs\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAlwJAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:48:35.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
